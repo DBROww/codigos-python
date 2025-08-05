@@ -1,0 +1,5 @@
+print('Olá! Irei calcular seu IMC!')
+altura=float(input('Por favor, digite sua altura em metros: '))
+peso=float(input('Agore digite seu peso em kg: '))
+IMC=peso/(altura*altura)
+print(f'Seu IMC é {IMC:.2f}')

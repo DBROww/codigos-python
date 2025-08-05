@@ -1,0 +1,8 @@
+nome=str('Davi')
+peso=float(65)
+idade=int(16)
+estuda=bool(True)
+print(nome,end=',')
+print(peso,end=',')
+print(idade,end=',')
+print(estuda,end='.')

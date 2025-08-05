@@ -1,0 +1,23 @@
+lista = [4,5,3,5]
+print(f'Lista inicial - {lista}')
+lista.append(2)
+print(f'Acrescenta informações na lista - {lista}')
+lista.insert(2,-3)
+print(f'Acrescenta a informação na posição indicada - {lista}')
+lista.remove(4)
+print(f'Remove o 4 da lista - {lista}')
+lista.sort()
+print(f'Ordena a lista em ordem crescente - {lista}')
+lista.reverse()
+print(f'Ordena a lista em ordem decrescente - {lista}')
+qnt=lista.count(5)
+print(f'Mostra quantos 5 tem na lista - {qnt}')
+exc=lista.pop()
+print(f'Tira o último iten da lista e guarda em exc - {lista}')
+print(f'Mostra o intem recebido pelo pop - {exc}')
+del lista[2]
+print(f' Deleta o número na posição indicada - {lista}')
+del lista[2:5]
+print(f' Deleta o número de uma posição até outra indicada - {lista}')
+lista.clear()
+print(f'Limpa a lista - {lista}')
